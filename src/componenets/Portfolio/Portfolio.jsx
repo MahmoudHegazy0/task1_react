@@ -1,8 +1,8 @@
 import React from "react";
-import imgPortofilo from "../../assets/imgs/Home.svg";
-import img1 from "../../assets/imgs/1.jpg";
-import img2 from "../../assets/imgs/1_New1.jpg";
-import img3 from "../../assets/imgs/2.jpg";
+import imgPortofilo from "../assets/imgs/Home.svg";
+import img1 from "../assets/imgs/1.jpg";
+import img2 from "../assets/imgs/1_New1.jpg";
+import img3 from "../assets/imgs/2.jpg";
 import "./Portfolio.css";
 import Navbar from "../Navbar/Navbar";
 import Footer from "../Footer/Footer";
