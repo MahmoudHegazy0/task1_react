@@ -1,5 +1,5 @@
 import React from "react";
-import imgHome from "../../assets/imgs/Home.svg";
+import imgHome from "../assets/imgs/Home.svg";
 import "./Home.css";
 import Footer from "../Footer/Footer";
 import Navbar from "../Navbar/Navbar";
