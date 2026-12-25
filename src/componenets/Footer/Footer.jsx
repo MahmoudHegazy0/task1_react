@@ -15,8 +15,8 @@ export default function Footer() {
                   <h3 className="text-uppercase text-white mb-4 fs-5 ">
                     LOCATION
                   </h3>
-                  <p className="text-white fs-6">2215 John Daniel Drive</p>
-                  <p className="text text-white fs-6">Clark, MO 65243</p>
+                  <p className="text-white fs-6">Ain Shams</p>
+                  <p className="text text-white fs-6">Cairo, Egypt</p>
                 </div>
                 <div className="col-md-4 col-lg-2 col-xl-2 mx-auto mb-2 pt-5">
                   {/* Links */}
@@ -27,30 +27,44 @@ export default function Footer() {
                     AROUND THE WEB
                   </h3>
                   <div>
-                    <a href className="me-4 text-reset">
-                      <i className="fab fa-facebook-f text-white border border-2 rounded-circle" />
+                    <a
+                      href="https://github.com/MahmoudHegazy0"
+                      target="_blank"
+                      rel="noreferrer"
+                      className="me-4 text-reset"
+                      aria-label="GitHub"
+                    >
+                      <i className="fab fa-github text-white border border-2 rounded-circle " />
                     </a>
-                    <a href className="me-4 text-reset">
-                      <i className="fab fa-twitter text-white border border-2 rounded-circle " />
-                    </a>
-                    <a href className="me-4 text-reset">
+                    <a
+                      href="https://www.linkedin.com/in/mahmoud-hegazy-7a400122b"
+                      target="_blank"
+                      rel="noreferrer"
+                      className="me-4 text-reset"
+                      aria-label="LinkedIn"
+                    >
                       <i className="fab fa-linkedin text-white border border-2 rounded-circle " />
                     </a>
-                    <a href className="me-4 text-reset">
+                    <a
+                      href="https://mahmoudhegazy0.github.io/mahmoud-portfolio/"
+                      target="_blank"
+                      rel="noreferrer"
+                      className="me-4 text-reset"
+                      aria-label="Portfolio"
+                    >
                       <i className="fa-solid fa-globe text-white border border-2 rounded-circle " />
                     </a>
                   </div>
                 </div>
                 {/* Grid column */}
-                {/* Grid column */}
                 <div className="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4 pt-5">
                   {/* Links */}
                   <h3 className="text-uppercase text-white mb-4 fs-4 ">
-                    ABOUT FREELANCER
+                    ABOUT PROJECT
                   </h3>
                   <p className="text-white fs-6">
-                    Freelance is a free to use,licensed Bootstrap theme created
-                    by Route
+                    Single-page web application built with React 18, React Router,
+                    and Bootstrap 5.
                   </p>
                 </div>
                 {/* Grid column */}
@@ -62,7 +76,7 @@ export default function Footer() {
             className="text-center p-4 fs-6"
             style={{ backgroundColor: "#1a252f", color: "#f0f8ff" }}
           >
-            Copyright © Your Website 2021
+            Copyright © 2026 Mahmoud Hegazy
           </div>
           {/* Copyright */}
         </footer>
